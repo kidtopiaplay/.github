@@ -1,34 +1,113 @@
-# Kidtopia
+<div align="center">
+  <a href="https://kidtopiaplay.com/"><img src="assets/kidtopia.svg" alt="Kidtopia — original browser games for kids" width="100%" /></a>
+</div>
 
-**Free, kid-safe games that play right in the browser — no downloads, no accounts.**
-Play them all at **[kidtopiaplay.com](https://kidtopiaplay.com)**.
+<p align="center">
+  <a href="https://kidtopiaplay.com/"><strong>Browse all games</strong></a> ·
+  <a href="https://kidtopiaplay.com/es/">Juega en español</a>
+</p>
 
-*Juegos gratis y seguros para niños, directo en el navegador. Versión en español:
-[kidtopiaplay.com/es](https://kidtopiaplay.com/es/).*
+## Gameplay gallery
 
-## Our games
+<div align="center">
+    <a href="https://kidtopiaplay.com/play/snowballroll/"><img src="assets/games/snowballroll.gif" alt="Snowball Roll gameplay" width="600" /></a>
+    <h3>Snowball Roll</h3>
+    <p>Roll down a snowy mountain, scoop up little objects and build a snowman.</p>
+    <p><a href="https://kidtopiaplay.com/play/snowballroll/"><strong>Play Snowball Roll</strong></a> · <a href="https://github.com/kidtopiaplay/snowballroll">Source code</a></p>
+</div>
 
-| Game | What you do | Play | Code |
-|---|---|---|---|
-| **Snowball Roll** | Roll a snowball down a snowy mountain, scoop up everything smaller and build the biggest snowman you can | [Play](https://kidtopiaplay.com/games/snowballroll/) | [snowballroll](https://github.com/kidtopiaplay/snowballroll) |
-| **Zoomway** | Skate a sunny boardwalk as the calmest capybara in the world | [Play](https://kidtopiaplay.com/games/zoomway/) | [zoomway](https://github.com/kidtopiaplay/zoomway) |
-| **Flingdom** | Stretch a festival ribbon and fling pom-poms to free the balloons | [Play](https://kidtopiaplay.com/games/flingdom/) | [flingdom](https://github.com/kidtopiaplay/flingdom) |
-| **Mystery Zoo** | Compare animal clues to find who is hiding in the crate — 80 animals in eight languages | [Play](https://kidtopiaplay.com/games/mystery-zoo/) | [mystery-zoo](https://github.com/kidtopiaplay/mystery-zoo) |
-| **Letterlock** | Dial a word to open the chests in the windmill loft — word lists in eight languages | [Play](https://kidtopiaplay.com/games/letterlock/) | [letterlock](https://github.com/kidtopiaplay/letterlock) |
-| **Spindrop** | Turn a giant flower stalk so Dew the raindrop drops through to a thirsty bud | [Play](https://kidtopiaplay.com/games/spindrop/) | [spindrop](https://github.com/kidtopiaplay/spindrop) |
-| **Gatecrash** | Steer paint-blob Dabs through arithmetic gates and color a picture | [Play](https://kidtopiaplay.com/games/gatecrash/) | [gatecrash](https://github.com/kidtopiaplay/gatecrash) |
-| **Gridlock** | Slide the cars so the ice-cream van can reach the beach | [Play](https://kidtopiaplay.com/games/gridlock/) | [gridlock](https://github.com/kidtopiaplay/gridlock) |
-| **Hedgehop** | Hop a little hedgehog across a toy-box world | [Play](https://kidtopiaplay.com/games/hedgehop/) | [hedgehop](https://github.com/kidtopiaplay/hedgehop) |
-| **Tune Tap** | A rhythm game where the falling pattern is the melody | [Play](https://kidtopiaplay.com/games/tunetap/) | [tunetap](https://github.com/kidtopiaplay/tunetap) |
-| **Math Quest** | Math practice in Spanish, with 3D worlds and hands-on labs | [Play](https://kidtopiaplay.com/games/mathreview/) | [mathreview](https://github.com/kidtopiaplay/mathreview) |
-| **Touchline** | Football management with a 3D match | [Play](https://kidtopiaplay.com/games/touchline/) | [touchline](https://github.com/kidtopiaplay/touchline) |
+<table>
+  <tr>
+    <td width="50%" valign="top">
+    <a href="https://kidtopiaplay.com/play/mysteryzoo/"><img src="assets/games/mysteryzoo.gif" alt="Mystery Zoo gameplay" width="448" /></a>
+    <h3>Mystery Zoo</h3>
+    <p>Compare animal clues to find who's hiding in the crate.</p>
+    <p><a href="https://kidtopiaplay.com/play/mysteryzoo/"><strong>Play Mystery Zoo</strong></a> · <a href="https://github.com/kidtopiaplay/mysteryzoo">Source code</a></p>
+    </td>
+    <td width="50%" valign="top">
+    <a href="https://kidtopiaplay.com/play/zoomway/"><img src="assets/games/zoomway.gif" alt="Zoomway gameplay" width="448" /></a>
+    <h3>Zoomway</h3>
+    <p>Skate a sunny boardwalk as a capybara.</p>
+    <p><a href="https://kidtopiaplay.com/play/zoomway/"><strong>Play Zoomway</strong></a> · <a href="https://github.com/kidtopiaplay/zoomway">Source code</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+    <a href="https://kidtopiaplay.com/play/flingdom/"><img src="assets/games/flingdom.gif" alt="Flingdom gameplay" width="448" /></a>
+    <h3>Flingdom</h3>
+    <p>Stretch a ribbon and fling pom-poms to free the balloons.</p>
+    <p><a href="https://kidtopiaplay.com/play/flingdom/"><strong>Play Flingdom</strong></a> · <a href="https://github.com/kidtopiaplay/flingdom">Source code</a></p>
+    </td>
+    <td width="50%" valign="top">
+    <a href="https://kidtopiaplay.com/play/letterlock/"><img src="assets/games/letterlock.gif" alt="Letterlock gameplay" width="448" /></a>
+    <h3>Letterlock</h3>
+    <p>Use letter clues to open the windmill's chests.</p>
+    <p><a href="https://kidtopiaplay.com/play/letterlock/"><strong>Play Letterlock</strong></a> · <a href="https://github.com/kidtopiaplay/letterlock">Source code</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+    <a href="https://kidtopiaplay.com/play/spindrop/"><img src="assets/games/spindrop.gif" alt="Spindrop gameplay" width="448" /></a>
+    <h3>Spindrop</h3>
+    <p>Spin the flower stalk to guide Dew through the gaps.</p>
+    <p><a href="https://kidtopiaplay.com/play/spindrop/"><strong>Play Spindrop</strong></a> · <a href="https://github.com/kidtopiaplay/spindrop">Source code</a></p>
+    </td>
+    <td width="50%" valign="top">
+    <a href="https://kidtopiaplay.com/play/gatecrash/"><img src="assets/games/gatecrash.gif" alt="Gatecrash gameplay" width="448" /></a>
+    <h3>Gatecrash</h3>
+    <p>Run a squad of paint blobs through arithmetic gates.</p>
+    <p><a href="https://kidtopiaplay.com/play/gatecrash/"><strong>Play Gatecrash</strong></a> · <a href="https://github.com/kidtopiaplay/gatecrash">Source code</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+    <a href="https://kidtopiaplay.com/play/gridlock/"><img src="assets/games/gridlock.gif" alt="Gridlock gameplay" width="448" /></a>
+    <h3>Gridlock</h3>
+    <p>Slide cars aside to let the ice-cream van reach the beach.</p>
+    <p><a href="https://kidtopiaplay.com/play/gridlock/"><strong>Play Gridlock</strong></a> · <a href="https://github.com/kidtopiaplay/gridlock">Source code</a></p>
+    </td>
+    <td width="50%" valign="top">
+    <a href="https://kidtopiaplay.com/play/hedgehop/"><img src="assets/games/hedgehop.gif" alt="Hedgehop gameplay" width="448" /></a>
+    <h3>Hedgehop</h3>
+    <p>Hop a tiny hedgehog across a toy-box world.</p>
+    <p><a href="https://kidtopiaplay.com/play/hedgehop/"><strong>Play Hedgehop</strong></a> · <a href="https://github.com/kidtopiaplay/hedgehop">Source code</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+    <a href="https://kidtopiaplay.com/play/tunetap/"><img src="assets/games/tunetap.gif" alt="Tune Tap gameplay" width="448" /></a>
+    <h3>Tune Tap</h3>
+    <p>Tap the melody as notes fall down the lanes.</p>
+    <p><a href="https://kidtopiaplay.com/play/tunetap/"><strong>Play Tune Tap</strong></a> · <a href="https://github.com/kidtopiaplay/tunetap">Source code</a></p>
+    </td>
+    <td width="50%" valign="top">
+    <a href="https://kidtopiaplay.com/play/mathreview/"><img src="assets/games/mathreview.gif" alt="Math Quest gameplay" width="448" /></a>
+    <h3>Math Quest</h3>
+    <p>Explore fractions, algebra and geometry in a Spanish-language adventure.</p>
+    <p><a href="https://kidtopiaplay.com/play/mathreview/"><strong>Play Math Quest</strong></a> · <a href="https://github.com/kidtopiaplay/mathreview">Source code</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+    <a href="https://kidtopiaplay.com/play/touchline/"><img src="assets/games/touchline.gif" alt="Touchline gameplay" width="448" /></a>
+    <h3>Touchline</h3>
+    <p>Manage a football club and watch your matches in 3D.</p>
+    <p><a href="https://kidtopiaplay.com/play/touchline/"><strong>Play Touchline</strong></a> · <a href="https://github.com/kidtopiaplay/touchline">Source code</a></p>
+    </td>
+    <td width="50%" valign="top">
+    <a href="https://kidtopiaplay.com/play/geometrysurvivor/"><img src="assets/games/geometrysurvivor.gif" alt="Geometry Survivor gameplay" width="448" /></a>
+    <h3>Geometry Survivor</h3>
+    <p>Dodge swarms of geometric shapes and build up your powers.</p>
+    <p><a href="https://kidtopiaplay.com/play/geometrysurvivor/"><strong>Play Geometry Survivor</strong></a> · <a href="https://github.com/kidtopiaplay/geometrysurvivors">Source code</a></p>
+    </td>
+  </tr>
+</table>
 
 ## Licenses
 
-Every game is free to play. Each repository carries its own license, so check its `LICENSE.md`
-before reusing the code; where there is a `COMMERCIAL-LICENSE.md`, it explains how to license
-the game for commercial use.
+Every game is free to play. Check the source repository's license before reusing its code.
+Where a repository includes a `COMMERCIAL-LICENSE.md`, it explains how to license the game for commercial use.
 
----
-
-Made by [Ceiboware](https://ceiboware.com) in Ecuador.
+<div align="center">
+  <a href="https://ceiboware.com/"><img src="assets/ceiboware.svg" alt="Made by Ceiboware in Guayaquil, Ecuador" width="100%" /></a>
+</div>
